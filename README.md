@@ -1,2 +1,6 @@
 # westnile-sport-arena-news-correspondent-
-We are here to give the latest sport news update 
+Latest football news updates 
+match results and fixtures 
+players transfer information 
+contact us
+westnile-sport-arena-news-correspondent-
